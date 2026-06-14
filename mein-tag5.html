@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mein Tag</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap');
+
+  :root {
+    --sand: #F3F0FA;
+    --sand-dark: #E6E0F5;
+    --warm-brown: #6B4F8A;
+    --soft-rose: #B97FD4;
+    --sage: #6DBF7E;
+    --text: #2D1F3D;
+    --text-light: #7A6A8A;
+    --white: #FDFBFF;
+    --shadow: rgba(107, 79, 138, 0.12);
+    --mai: #6DBF7E;
+    --lila: #B97FD4;
+    --lila-light: #E8D5F5;
+    --mai-light: #D4F0DA;
+    --honey: #F5C842;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--sand);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding: 0 0 60px;
+  }
+
+  /* ── VIEWS ── */
+  .view { display: none; }
+  .view.active { display: block; }
+
+  /* ── HEADER ── */
+  .top-bar {
+    background: var(--white);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  .top-bar h1 {
+    font-family: 'Lora', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--warm-brown);
+  }
+
+  .top-bar .sub {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    font-weight: 300;
+  }
+
+  .icon-btn {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    padding: 4px 8px;
+    color: var(--warm-brown);
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .icon-btn:hover { background: var(--sand); }
+
+  /* ── QUOTE BANNER ── */
+  .quote-banner {
+    background: linear-gradient(135deg, var(--lila-light), var(--mai-light));
+    padding: 16px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--sand-dark);
+  }
+  .quote-banner .quote-text {
+    font-family: 'Lora', serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--warm-brown);
+    line-height: 1.6;
+  }
+  .quote-banner .quote-author {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    margin-top: 5px;
+    font-weight: 300;
+  }
+
+  /* ── DAY NAV ── */
+  .day-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: var(--sand-dark);
+  }
+
+  .day-nav .date-label {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    color: var(--text);
+    text-align: center;
+    flex: 1;
+  }
+
+  .day-nav .date-label .weekday {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    display: block;
+  }
+
+  .nav-arrow {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--warm-brown);
+    cursor: pointer;
+    padding: 4px 12px;
+    opacity: 1;
+    transition: opacity 0.2s;
+  }
+  .nav-arrow:disabled { opacity: 0.2; cursor: default; }
+
+  /* ── PROGRESS ── */
+  .progress-wrap {
+    padding: 10px 20px 0;
+  }
+  .progress-row {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.75rem;
+    color: var(--text-light);
+    margin-bottom: 5px;
+  }
+  .progress-bar-bg {
+    height: 5px;
+    background: var(--sand-dark);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(to right, var(--lila), var(--mai));
+    border-radius: 10px;
+    transition: width 0.4s ease;
+    width: 0%;
+  }
+
+  /* ── CONTENT ── */
+  .content {
+    padding: 12px 16px 24px;
+  }
+
+  .section {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 10px var(--shadow);
+  }
+
+  .section-title {
+    font-family: 'Lora', serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--warm-brown);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .task-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+
+  .task-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    cursor: pointer;
+    padding: 7px 8px;
+    border-radius: 9px;
+    transition: background 0.15s;
+    user-select: none;
+  }
+  .task-item:hover { background: var(--sand); }
+
+  .task-item input[type="checkbox"] {
+    appearance: none;
+    width: 21px; height: 21px; min-width: 21px;
+    border: 2px solid var(--soft-rose);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+  }
+  .task-item input[type="checkbox"]:checked {
+    background: var(--soft-rose);
+    border-color: var(--soft-rose);
+  }
+  .task-item input[type="checkbox"]:checked::after {
+    content: '✓';
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .task-label {
+    font-size: 0.9rem;
+    color: var(--text);
+    font-weight: 300;
+    transition: color 0.2s;
+  }
+  .task-item.done .task-label {
+    color: var(--text-light);
+    text-decoration: line-through;
+    text-decoration-color: var(--soft-rose);
+  }
+
+  .vagus .task-item input[type="checkbox"] { border-color: var(--mai); }
+  .vagus .task-item input[type="checkbox"]:checked { background: var(--mai); border-color: var(--mai); }
+
+  .section-koerper { border-left: 4px solid #F5A0C0; }
+  .section-essen   { border-left: 4px solid var(--honey); }
+  .section-bewegung{ border-left: 4px solid var(--mai); }
+  .section-ruhe    { border-left: 4px solid var(--lila); }
+  .section-kontakt { border-left: 4px solid #F5A0C0; }
+  .section-vagus   { border-left: 4px solid var(--mai); }
+  .section-abend   { border-left: 4px solid var(--lila); }
+  .section-koerper .section-title { color: #C0527A; }
+  .section-essen   .section-title { color: #B07A00; }
+  .section-bewegung .section-title { color: #3A8A4A; }
+  .section-ruhe    .section-title { color: var(--warm-brown); }
+  .section-kontakt .section-title { color: #C0527A; }
+  .section-vagus   .section-title { color: #3A8A4A; }
+  .section-abend   .section-title { color: var(--warm-brown); }
+
+  .section-koerper .task-item input[type="checkbox"] { border-color: #F5A0C0; }
+  .section-koerper .task-item input[type="checkbox"]:checked { background: #F5A0C0; border-color: #F5A0C0; }
+  .section-essen .task-item input[type="checkbox"] { border-color: var(--honey); }
+  .section-essen .task-item input[type="checkbox"]:checked { background: var(--honey); border-color: var(--honey); }
+  .section-bewegung .task-item input[type="checkbox"] { border-color: var(--mai); }
+  .section-bewegung .task-item input[type="checkbox"]:checked { background: var(--mai); border-color: var(--mai); }
+  .section-ruhe .task-item input[type="checkbox"] { border-color: var(--lila); }
+  .section-ruhe .task-item input[type="checkbox"]:checked { background: var(--lila); border-color: var(--lila); }
+  .section-kontakt .task-item input[type="checkbox"] { border-color: #F5A0C0; }
+  .section-kontakt .task-item input[type="checkbox"]:checked { background: #F5A0C0; border-color: #F5A0C0; }
+  .section-abend .task-item input[type="checkbox"] { border-color: var(--lila); }
+  .section-abend .task-item input[type="checkbox"]:checked { background: var(--lila); border-color: var(--lila); }
+
+  /* Energie */
+  .energie-label { font-size: 0.8rem; color: var(--text-light); margin-bottom: 8px; font-weight: 300; }
+  .energie-buttons { display: flex; gap: 6px; flex-wrap: wrap; }
+  .energie-btn {
+    border: 2px solid var(--sand-dark);
+    background: transparent;
+    border-radius: 18px;
+    padding: 5px 12px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    color: var(--text-light);
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s;
+  }
+  .energie-btn:hover { border-color: var(--soft-rose); color: var(--warm-brown); }
+  .energie-btn.active { background: var(--lila); border-color: var(--lila); color: white; }
+
+  /* Gutgetan */
+  .gutgetan-area {
+    width: 100%;
+    min-height: 90px;
+    border: none;
+    background: var(--sand);
+    border-radius: 9px;
+    padding: 11px 13px;
+    font-family: 'Lora', serif;
+    font-size: 0.9rem;
+    color: var(--text);
+    resize: vertical;
+    outline: none;
+    line-height: 1.6;
+    transition: background 0.2s;
+  }
+  .gutgetan-area:focus { background: var(--sand-dark); }
+  .gutgetan-area::placeholder { color: var(--text-light); font-style: italic; }
+
+  /* Save */
+  .save-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .save-btn {
+    background: linear-gradient(135deg, var(--lila), var(--mai));
+    color: white;
+    border: none;
+    border-radius: 22px;
+    padding: 11px 28px;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+  }
+  .save-btn:hover { opacity: 0.88; }
+  .save-btn:active { transform: scale(0.98); }
+
+  .saved-msg {
+    font-size: 0.82rem;
+    color: var(--mai);
+    font-style: italic;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .saved-msg.show { opacity: 1; }
+
+  /* ── HISTORY VIEW ── */
+  .history-content { padding: 20px 16px; }
+  .history-title {
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    color: var(--warm-brown);
+    margin-bottom: 16px;
+    font-weight: 400;
+  }
+
+  .history-empty {
+    text-align: center;
+    color: var(--text-light);
+    font-style: italic;
+    font-size: 0.9rem;
+    padding: 40px 0;
+  }
+
+  .history-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+
+  .history-item {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 8px var(--shadow);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background 0.15s;
+  }
+  .history-item:hover { background: var(--sand-dark); }
+
+  .history-item .h-date {
+    font-family: 'Lora', serif;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+  .history-item .h-sub {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    margin-top: 2px;
+    font-weight: 300;
+  }
+  .history-item .h-arrow { color: var(--text-light); font-size: 1rem; }
+
+  .history-item .h-bar {
+    width: 48px;
+    height: 4px;
+    background: var(--sand-dark);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 6px;
+  }
+  .history-item .h-bar-fill {
+    height: 100%;
+    background: linear-gradient(to right, var(--lila), var(--mai));
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ DAY VIEW ══ -->
+<div class="view active" id="view-day">
+
+  <div class="top-bar">
+    <div>
+      <div class="top-bar h1" style="font-family:'Lora',serif;font-size:1.3rem;font-weight:400;color:var(--warm-brown);">Mein Tag</div>
+    </div>
+    <button class="icon-btn" onclick="showHistory()" title="Alle Tage">📖</button>
+  </div>
+
+  <div class="day-nav">
+    <button class="nav-arrow" id="btn-prev" onclick="goDay(-1)">‹</button>
+    <div class="date-label">
+      <span class="weekday" id="nav-weekday"></span>
+      <span id="nav-date"></span>
+    </div>
+    <button class="nav-arrow" id="btn-next" onclick="goDay(1)">›</button>
+  </div>
+
+  <div class="quote-banner" id="quote-banner"></div>
+
+  <div class="progress-wrap">
+    <div class="progress-row"><span id="progress-text">0 von 0 erledigt</span></div>
+    <div class="progress-bar-bg"><div class="progress-bar-fill" id="progress-fill"></div></div>
+  </div>
+
+  <div class="content">
+
+    <div class="section section-koerper">
+      <div class="section-title">🌸 Körperpflege & Morgenroutine</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Aufgestanden</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Geduscht / gewaschen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Angezogen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Zähne geputzt</span></li>
+      </ul>
+    </div>
+
+    <div class="section section-essen">
+      <div class="section-title">🍵 Mahlzeiten & Essen</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Frühstück</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Erste Zwischenmahlzeit</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Mittagessen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Zweite Zwischenmahlzeit</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Abendessen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Genug getrunken</span></li>
+      </ul>
+    </div>
+
+    <div class="section section-bewegung">
+      <div class="section-title">🌿 Bewegung & Spaziergang</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Kurz draußen gewesen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Spaziergang</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Sanfte Bewegung / Stretching</span></li>
+      </ul>
+    </div>
+
+    <div class="section section-ruhe">
+      <div class="section-title">🕊️ Ruhe & Pausen</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Bewusste Pause gemacht</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Hingelegt / geruht</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Etwas Schönes getan</span></li>
+      </ul>
+    </div>
+
+    <div class="section section-kontakt">
+      <div class="section-title">💛 Kontakte & Menschen</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Jemanden geschrieben oder angerufen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Zeit mit jemandem verbracht</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Um Unterstützung gebeten</span></li>
+      </ul>
+    </div>
+
+    <div class="section section-vagus vagus">
+      <div class="section-title">🌊 Vagusnerv anregen</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Tief geatmet / 4-7-8 Atmung</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Gesummt oder gesungen</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Kaltes Wasser ins Gesicht</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Seufzen / Ausatmen verlängert</span></li>
+      </ul>
+    </div>
+
+    <div class="section section-abend">
+      <div class="section-title">🌙 Abendroutine</div>
+      <ul class="task-list">
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Zähne geputzt</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Tag reflektiert</span></li>
+        <li class="task-item" onclick="toggle(this)"><input type="checkbox"><span class="task-label">Gebet</span></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">🔋 Wie fühlt sich mein Körper heute an?</div>
+      <p class="energie-label">Allgemein:</p>
+      <div class="energie-buttons">
+        <button class="energie-btn" onclick="setEnergie(this)">sehr erschöpft</button>
+        <button class="energie-btn" onclick="setEnergie(this)">müde</button>
+        <button class="energie-btn" onclick="setEnergie(this)">so mittel</button>
+        <button class="energie-btn" onclick="setEnergie(this)">okay</button>
+        <button class="energie-btn" onclick="setEnergie(this)">überraschend gut</button>
+      </div>
+      <p class="energie-label" style="margin-top:14px;">Übelkeit:</p>
+      <div class="energie-buttons">
+        <button class="energie-btn uebelkeit-btn" onclick="setUebelkeit(this)">keine</button>
+        <button class="energie-btn uebelkeit-btn" onclick="setUebelkeit(this)">leicht</button>
+        <button class="energie-btn uebelkeit-btn" onclick="setUebelkeit(this)">mittel</button>
+        <button class="energie-btn uebelkeit-btn" onclick="setUebelkeit(this)">stark</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">⭐ Meine Aufgabe heute</div>
+      <p class="energie-label">Auch eine kleine Sache zählt.</p>
+      <textarea class="gutgetan-area" id="aufgabe" placeholder="Was habe ich heute geschafft?"></textarea>
+    </div>
+
+    <div class="section">
+      <div class="section-title">✨ Was hat heute gut getan?</div>
+      <textarea class="gutgetan-area" id="gutgetan" placeholder="Hier kannst du aufschreiben, was sich heute gut angefühlt hat – auch kleine Dinge zählen."></textarea>
+    </div>
+
+    <div class="section">
+      <div class="save-row">
+        <button class="save-btn" onclick="speichern()">Tag speichern</button>
+        <span class="saved-msg" id="saved-msg">Gespeichert ✓</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ HISTORY VIEW ══ -->
+<div class="view" id="view-history">
+  <div class="top-bar">
+    <button class="icon-btn" onclick="showDay()" title="Zurück">←</button>
+    <div style="font-family:'Lora',serif;font-size:1.1rem;font-weight:400;color:var(--warm-brown);">Meine Tage</div>
+    <div style="width:40px;"></div>
+  </div>
+
+  <div class="history-content">
+    <ul class="history-list" id="history-list"></ul>
+    <p class="history-empty" id="history-empty" style="display:none;">Noch keine gespeicherten Tage.</p>
+  </div>
+</div>
+
+<script>
+  const TAGE = ['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+  const MONATE = ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+
+  // currentDate as YYYY-MM-DD string
+  let currentDate = todayKey();
+
+  function todayKey() {
+    const n = new Date();
+    return n.toISOString().slice(0, 10);
+  }
+
+  function keyToDate(k) {
+    const [y,m,d] = k.split('-').map(Number);
+    return new Date(y, m-1, d);
+  }
+
+  function formatDate(k) {
+    const d = keyToDate(k);
+    return d.getDate() + '. ' + MONATE[d.getMonth()] + ' ' + d.getFullYear();
+  }
+
+  function formatWeekday(k) {
+    return TAGE[keyToDate(k).getDay()];
+  }
+
+  function storageKey(k) { return 'mein-tag-' + k; }
+
+  function loadDay(k) {
+    try {
+      const raw = localStorage.getItem(storageKey(k));
+      return raw ? JSON.parse(raw) : null;
+    } catch(e) { return null; }
+  }
+
+  function saveDay(k, data) {
+    try { localStorage.setItem(storageKey(k), JSON.stringify(data)); } catch(e) {}
+  }
+
+  function collectCurrentState() {
+    const tasks = [];
+    document.querySelectorAll('.task-item').forEach(item => {
+      tasks.push({
+        label: item.querySelector('.task-label').textContent,
+        done: item.querySelector('input').checked
+      });
+    });
+    const energie = document.querySelector('.energie-btn.active:not(.uebelkeit-btn)')?.textContent || '';
+    const uebelkeit = document.querySelector('.uebelkeit-btn.active')?.textContent || '';
+    const aufgabe = document.getElementById('aufgabe').value;
+    const gutgetan = document.getElementById('gutgetan').value;
+    return { tasks, energie, uebelkeit, aufgabe, gutgetan };
+  }
+
+  function applyState(data) {
+    const items = document.querySelectorAll('.task-item');
+    items.forEach(item => {
+      item.querySelector('input').checked = false;
+      item.classList.remove('done');
+    });
+    document.querySelectorAll('.energie-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('gutgetan').value = '';
+    document.getElementById('aufgabe').value = '';
+
+    if (!data) { updateProgress(); return; }
+
+    data.tasks?.forEach((t, i) => {
+      if (items[i] && t.done) {
+        items[i].querySelector('input').checked = true;
+        items[i].classList.add('done');
+      }
+    });
+    if (data.energie) {
+      document.querySelectorAll('.energie-btn:not(.uebelkeit-btn)').forEach(b => {
+        if (b.textContent === data.energie) b.classList.add('active');
+      });
+    }
+    if (data.uebelkeit) {
+      document.querySelectorAll('.uebelkeit-btn').forEach(b => {
+        if (b.textContent === data.uebelkeit) b.classList.add('active');
+      });
+    }
+    document.getElementById('aufgabe').value = data.aufgabe || '';
+    document.getElementById('gutgetan').value = data.gutgetan || '';
+    updateProgress();
+  }
+
+  function renderDayNav() {
+    document.getElementById('nav-date').textContent = formatDate(currentDate);
+    document.getElementById('nav-weekday').textContent = formatWeekday(currentDate);
+
+    // disable next if today
+    document.getElementById('btn-next').disabled = currentDate >= todayKey();
+
+    // disable prev if no earlier entries exist
+    const keys = getAllKeys().filter(k => k < currentDate);
+    document.getElementById('btn-prev').disabled = keys.length === 0;
+  }
+
+  function getAllKeys() {
+    const keys = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith('mein-tag-')) keys.push(k.replace('mein-tag-', ''));
+    }
+    return keys.sort();
+  }
+
+  function goDay(dir) {
+    // auto-save current before navigating
+    saveDay(currentDate, collectCurrentState());
+
+    if (dir === -1) {
+      const earlier = getAllKeys().filter(k => k < currentDate);
+      if (earlier.length > 0) currentDate = earlier[earlier.length - 1];
+    } else {
+      const later = getAllKeys().filter(k => k > currentDate);
+      if (later.length > 0) currentDate = later[0];
+      else currentDate = todayKey();
+    }
+
+    applyState(loadDay(currentDate));
+    renderDayNav();
+  }
+
+  function toggle(item) {
+    const cb = item.querySelector('input[type="checkbox"]');
+    cb.checked = !cb.checked;
+    item.classList.toggle('done', cb.checked);
+    updateProgress();
+    autoSave();
+  }
+
+  function setEnergie(btn) {
+    document.querySelectorAll('.energie-btn:not(.uebelkeit-btn)').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    autoSave();
+  }
+
+  function setUebelkeit(btn) {
+    document.querySelectorAll('.uebelkeit-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    autoSave();
+  }
+
+  function updateProgress() {
+    const all = document.querySelectorAll('.task-item input[type="checkbox"]');
+    const checked = document.querySelectorAll('.task-item input[type="checkbox"]:checked');
+    const pct = all.length ? Math.round(checked.length / all.length * 100) : 0;
+    document.getElementById('progress-fill').style.width = pct + '%';
+    document.getElementById('progress-text').textContent = checked.length + ' von ' + all.length + ' erledigt';
+  }
+
+  function autoSave() {
+    saveDay(currentDate, collectCurrentState());
+  }
+
+  function speichern() {
+    autoSave();
+    const msg = document.getElementById('saved-msg');
+    msg.classList.add('show');
+    setTimeout(() => msg.classList.remove('show'), 2500);
+    renderDayNav(); // update nav arrows in case this is first save
+  }
+
+  // ── HISTORY ──
+  function showHistory() {
+    autoSave();
+    const keys = getAllKeys().reverse(); // newest first
+    const list = document.getElementById('history-list');
+    const empty = document.getElementById('history-empty');
+    list.innerHTML = '';
+
+    if (keys.length === 0) {
+      empty.style.display = 'block';
+    } else {
+      empty.style.display = 'none';
+      keys.forEach(k => {
+        const data = loadDay(k);
+        const total = data?.tasks?.length || 0;
+        const done = data?.tasks?.filter(t => t.done).length || 0;
+        const pct = total ? Math.round(done / total * 100) : 0;
+        const isToday = k === todayKey();
+
+        const li = document.createElement('li');
+        li.className = 'history-item';
+        li.innerHTML = `
+          <div>
+            <div class="h-date">${formatWeekday(k)}, ${formatDate(k)}${isToday ? ' <span style="color:var(--soft-rose);font-size:0.75rem;">– heute</span>' : ''}</div>
+            <div class="h-sub">${done} von ${total} erledigt${data?.energie ? ' · ' + data.energie : ''}${data?.uebelkeit ? ' · Übelkeit: ' + data.uebelkeit : ''}</div>
+            <div class="h-bar"><div class="h-bar-fill" style="width:${pct}%"></div></div>
+          </div>
+          <span class="h-arrow">›</span>
+        `;
+        li.addEventListener('click', () => {
+          currentDate = k;
+          applyState(loadDay(k));
+          renderDayNav();
+          showDay();
+        });
+        list.appendChild(li);
+      });
+    }
+
+    document.getElementById('view-day').classList.remove('active');
+    document.getElementById('view-history').classList.add('active');
+  }
+
+  function showDay() {
+    document.getElementById('view-history').classList.remove('active');
+    document.getElementById('view-day').classList.add('active');
+  }
+
+  // ── QUOTES ──
+  const QUOTES = [
+    { text: "Nicht müde werden, sondern dem Wunder leise, wie einem Vogel, die Hand hinhalten.", author: "Hilde Domin" },
+    { text: "Du musst nicht perfekt sein, um wertvoll zu sein.", author: "" },
+    { text: "Jeder Tag ist ein neuer Anfang.", author: "" },
+    { text: "Das Herz hat Gründe, die die Vernunft nicht kennt.", author: "Blaise Pascal" },
+    { text: "Sei du selbst die Veränderung, die du dir wünschst für diese Welt.", author: "Mahatma Gandhi" },
+    { text: "In der Stille liegt eine Kraft, die größer ist als Lärm.", author: "" },
+    { text: "Auch kleine Schritte bringen dich vorwärts.", author: "" },
+    { text: "Du bist genug – genau so, wie du bist.", author: "" },
+    { text: "Gott, gib mir die Gelassenheit, Dinge hinzunehmen, die ich nicht ändern kann.", author: "Reinhold Niebuhr" },
+    { text: "Wer sich selbst gegenüber freundlich ist, kann es auch anderen gegenüber sein.", author: "" },
+    { text: "Manchmal ist Ruhe die mutigste Antwort.", author: "" },
+    { text: "Atme ein, atme aus. Du bist hier.", author: "" },
+    { text: "Selbstfürsorge ist keine Schwäche – sie ist die Grundlage für alles andere.", author: "" },
+    { text: "Vertraue dem Prozess, auch wenn du den Weg nicht siehst.", author: "" },
+    { text: "Die Seele braucht Stille wie der Körper Schlaf.", author: "" },
+    { text: "Du trägst mehr Licht in dir, als du weißt.", author: "" },
+    { text: "Heute muss nicht perfekt sein. Heute darf einfach sein.", author: "" },
+    { text: "Im Kleinen liegt oft das Größte.", author: "" },
+    { text: "Der Weg entsteht beim Gehen.", author: "Antonio Machado" },
+    { text: "Sei sanft mit dir. Du tust dein Bestes.", author: "" },
+    { text: "Deine Grenzen zu kennen ist Weisheit. Sie zu respektieren ist Stärke.", author: "" },
+    { text: "Manchmal ist ein einziger guter Moment genug für einen ganzen Tag.", author: "" },
+    { text: "Du darfst langsam sein. Langsam ist auch eine Geschwindigkeit.", author: "" },
+    { text: "Wo Liebe ist, da ist Gott.", author: "Leo Tolstoi" },
+    { text: "Heute darf ich so sein, wie ich bin.", author: "" },
+    { text: "Kleine Dinge, liebevoll getan, können die Welt verändern.", author: "Mutter Teresa" },
+    { text: "Hoffnung ist das Licht, das auch in dunklen Nächten brennt.", author: "" },
+    { text: "Du bist nicht allein – auch wenn es sich so anfühlt.", author: "" },
+    { text: "Jeder Atemzug ist ein neuer Anfang.", author: "" },
+    { text: "Was auch immer heute war – du hast es gelebt.", author: "" },
+    { text: "Lass los, was dich schwer macht – auch nur für diesen Moment.", author: "" },
+  ];
+
+  function renderQuote() {
+    const dayOfYear = Math.floor((new Date() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+    const q = QUOTES[dayOfYear % QUOTES.length];
+    const banner = document.getElementById('quote-banner');
+    banner.innerHTML = `
+      <div class="quote-text">${q.text}</div>
+      ${q.author ? `<div class="quote-author">– ${q.author}</div>` : ''}
+    `;
+  }
+
+  // ── INIT ──
+  document.getElementById('gutgetan').addEventListener('input', autoSave);
+  document.getElementById('aufgabe').addEventListener('input', autoSave);
+  currentDate = todayKey();
+  applyState(loadDay(currentDate));
+  renderDayNav();
+  renderQuote();
+</script>
+</body>
+</html>
